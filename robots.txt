@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doyzfin.github.io/dirstack-astro-demo/sitemap-index.xml
